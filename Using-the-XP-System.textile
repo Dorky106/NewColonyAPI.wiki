@@ -1,0 +1,17 @@
+Using NewColonyAPI's XP system is probably one of the easiest things to do.
+
+Inside a job class's CraftingCooldown method's get you will include this before returning the value.
+<pre><code>
+if(NewColonyAPI.Managers.ConfigManager.getConfigBoolean("NewColonyAPI", "jobs.enabled"))
+{
+   Data.NPCData d = Managers.NPCManager.GetNPCData(__instance.UsedNPC.ID, __instance.Owner);
+   return StaticCraftingCooldown * d.XPData.getCraftingMultiplier(__instance.GetType().Name);
+}
+</code></pre>
+
+This will increase how fast crafting is finished, assuming that the XP system is enabled inside the NewColonyAPI's config file.
+
+Gaining XP is injected into the CraftingJobBase class so whenever a recipe is crafted the NPC will automatically gain XP.
+
+NOTE:
+If the XP system is turned off in NewColonyAPI the XP gains 
