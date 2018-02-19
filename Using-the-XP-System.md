@@ -1,0 +1,1 @@
+Using NewColonyAPI's XP system is probably one of the easiest things to do.
