@@ -1,1 +1,0 @@
-How to add new blocks/items using NewColonyAPI
