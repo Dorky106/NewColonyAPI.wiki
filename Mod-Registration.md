@@ -11,3 +11,10 @@ PhentrixGames.NewColonyAPI.Managers.ModManager.RegisterMod();
 * ConfigFolder(string = null): path to where config file is located.
 * ConfigName(string = "config.json"): Name of your config file if your mod uses one.
 * Dependencies(List<string> = null): List of mod names that your mod requires.
+  
+  
+Once the mod is registered it'll automatically do things such as:
+* [Auto Registering]  Types, Textures, Recipes, Events, Power Types, Power Recipes
+* [Config Manager]
+* [Localization](https://github.com/Dorky106/NewColonyAPI/wiki/Localization)
+* [Mesh Loading]
