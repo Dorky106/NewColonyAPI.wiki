@@ -1,0 +1,1 @@
+Localization is automatically done for any mods that registered to the API's Mod Manager
