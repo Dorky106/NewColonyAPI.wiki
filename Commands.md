@@ -12,5 +12,5 @@ The two functions required are:
 * id:  the player that used the command
 * args: everything that was typed
 * splits: the parts of the args pre-split up for you
-### Returning false will send the player the validuses
-### Returning true does whatever the command is meant to do
+* Returning false will send the player the validuses
+* Returning true does whatever the command is meant to do
