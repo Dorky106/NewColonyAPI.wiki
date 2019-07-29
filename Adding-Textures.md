@@ -1,1 +1,0 @@
-How to add Textures using NewColonyAPI
