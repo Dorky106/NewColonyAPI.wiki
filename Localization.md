@@ -1,5 +1,5 @@
 Localization is automatically done for any mods that registered to the API's Mod Manager.
-Just put your localizations inside your mod folder as such {modfolder}/gamedata/Localization/{language code}
+Just put your localizations inside your mod folder as such {modfolder}/gamedata/localization/{language code}
 
 Language codes the API currently accepts
 * cs-CZ
