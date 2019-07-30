@@ -1,0 +1,1 @@
+Blocks can be added in one of two ways.
