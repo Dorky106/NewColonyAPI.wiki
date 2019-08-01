@@ -1,0 +1,1 @@
+[Anti-Griefing](https://github.com/Dorky106/NewColonyAPI/wiki/Configuration#antigrief)
