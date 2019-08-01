@@ -1,0 +1,15 @@
+** Antigrief
+|Setting|Default|Description|
+|ultimatepermission|"debug"|Permission that by-passes all anti-griefing features|
+|permission|"admin"|Permission that by-passes all but banner placement|
+|spawnprotection|false|Affects if spawn if covered by anti-griefing, good for servers that want a fancy spawn location|
+|spawnradius|300|How many blocks from spawn before a player can place anything|
+|bannerprotection|true|Colony Anti-griefing, 200 blocks in a cube around the flag|
+|bannerbonusradius|200|Extra anti-griefing distance|
+** Chat
+** Events
+** Fluids
+** Login Messages
+** NPCs
+** Power System
+** Rotation Message
