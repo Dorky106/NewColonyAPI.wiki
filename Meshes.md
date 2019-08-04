@@ -1,0 +1,2 @@
+All meshes .ply or .obj inside the meshes folder paths are obtained and saved with the file's name(excluding file extension).  This happens for any mods registered with the API.  
+The path of a mesh can be obtained from the MeshManager using the GetMesh method. It takes a string modName, string MeshName, and outputs a string mesh.  The function returns a bool on if the mesh exists or not within the mod.  So it can be used to obtain meshes used by other mods that use the API.
