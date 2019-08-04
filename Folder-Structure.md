@@ -6,4 +6,10 @@ Mod Folder
 * * ores
 * * recipes
 * * textures
+* * * blocks
+* * * * albedo
+* * * * emmisive
+* * * * height
+* * * * normal
+* * * icons
 * * types
