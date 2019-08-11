@@ -13,3 +13,9 @@
 ** NPCs
 ** Power System
 ** Rotation Message
+|Setting|Default|Description|
+|color|"yellow"|The colour that the messages show up in|
+|enabled|false|Should this feature be enabled?|
+|interval|300|How often should one of the messages appear?(In Seconds)|
+|list|"Welcome"|The list of messages that it will rotate through|
+|style|bolditalic|What style should the font be? (normal, bold, bolditalic, italic)|
