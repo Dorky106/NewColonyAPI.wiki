@@ -17,5 +17,5 @@
 |color|"yellow"|The colour that the messages show up in (black, blue, brown, cyan, darkblue, green, grey, lightblue, lime, magenta, maroon, navy, olive, orange, purple, red, silver, teal, white, yellow)|
 |enabled|false|Should this feature be enabled?|
 |interval|300|How often should one of the messages appear?(In Seconds)|
-|list|"Welcome"|The list of messages that it will rotate through|
+|list|"Thanks for playing on our server"|The list of messages that it will rotate through|
 |style|bolditalic|What style should the font be? (normal, bold, bolditalic, italic)|
