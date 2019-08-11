@@ -14,7 +14,7 @@
 ** Power System
 ** Rotation Message
 |Setting|Default|Description|
-|color|"yellow"|The colour that the messages show up in|
+|color|"yellow"|The colour that the messages show up in (black, blue, brown, cyan, darkblue, green, grey, lightblue, lime, magenta, maroon, navy, olive, orange, purple, red, silver, teal, white, yellow)|
 |enabled|false|Should this feature be enabled?|
 |interval|300|How often should one of the messages appear?(In Seconds)|
 |list|"Welcome"|The list of messages that it will rotate through|
